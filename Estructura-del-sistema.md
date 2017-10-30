@@ -39,6 +39,6 @@ La aplicación permite acceso a diferentes servicios REST que implementan las fu
 
 La aplicación cuenta con un sistema de Logeo, para realizar la autenticación y verificarla antes de realizar cualquier consulta REST. La entidad usuario posee atributos donde se especifican el nombre de usuario y contraseña, el sistema toma esta información y la verifica su autenticidad, para luego generar un token de acceso
 
-**Más Información**: pagina de autenticacion
+**Más Información**: [https://github.com/LucasPagadizabal/Arquitectura/wiki/Autenticaci%C3%B3n](Sistema de Autenticación)
 
 
