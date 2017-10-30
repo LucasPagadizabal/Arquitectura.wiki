@@ -6,11 +6,10 @@ En la siguiente pagina se mostrara como esta planteada la aplicación a través 
 ## Diagrama de Paquetes
 ![](https://github.com/LucasPagadizabal/Arquitectura/blob/master/WebContent/images/d.pack.png)
 
-### Paquete entidades
-
-![imagen de diagrama entre entidades](url de imagen)
-
+* ### Paquete entidades
 La entidades están diseñadas de la siguiente manera:
+
+![](https://github.com/LucasPagadizabal/Arquitectura/blob/master/WebContent/images/d.entidades.png)
 
 
 **Usuario**: La entidad usuario es la que gestiona la aplicación. Administra la creación, edición y borrado de reuniones, como así también puede aceptar invitaciones de otros usuarios a diferentes reuniones. Otra funcionalidad de la entidad es que puede crear diferentes calendarios.
@@ -24,5 +23,22 @@ Este elemento posee la funcionalidad de saber si se superpone con otra reunión.
 
 **Notificación**: La entidad notificación tiene el propósito de actuar como invitación, posee el usuario al cual invitar y la reunión a asistir. Cada usuario posee una lista de notificaciones a las cuales puede aceptar o rechazar.
 
-### Paquete servicios
+* ### Paquete servicios
+
+La aplicación permite acceso a diferentes servicios REST que implementan las funciones básicas de persistencia en la base de datos CRUD(create,read,update,delete) y funcionalidades especificas del sistema:
+
+***UsuarioREST**
+
+***ReunionesREST**
+
+***CalendarioREST**
+
+***SalaREST**
+
+* ###Paquete Login
+
+La aplicación cuenta con un sistema de Logeo, para realizar la autenticación y verificarla antes de realizar cualquier consulta REST. La entidad usuario posee atributos donde se especifican el nombre de usuario y contraseña, el sistema toma esta información y la verifica su autenticidad, para luego generar un token de acceso
+
+**Más Información**: pagina de autenticacion
+
 
