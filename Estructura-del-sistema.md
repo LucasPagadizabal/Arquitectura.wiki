@@ -5,9 +5,11 @@ En la siguiente pagina se mostrara como esta planteada la aplicación a través 
 
 ## Diagrama de Paquetes
 
-
+![imagen de diagrama de paquetes del sistema](url de imagen)
 
 ### Paquete entidades
+
+![imagen de diagrama entre entidades](url de imagen)
 
 La entidades están diseñadas de la siguiente manera:
 
