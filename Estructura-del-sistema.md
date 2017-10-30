@@ -4,8 +4,7 @@
 En la siguiente pagina se mostrara como esta planteada la aplicación a través de diferentes diagramas.
 
 ## Diagrama de Paquetes
-
-![imagen de diagrama de paquetes del sistema](url de imagen)
+![](https://github.com/LucasPagadizabal/Arquitectura/blob/master/WebContent/images/d.pack.png)
 
 ### Paquete entidades
 
