@@ -35,7 +35,7 @@ La aplicación permite acceso a diferentes servicios REST que implementan las fu
 
 ***SalaREST**
 
-* ###Paquete Login
+* ### Paquete Login
 
 La aplicación cuenta con un sistema de Logeo, para realizar la autenticación y verificarla antes de realizar cualquier consulta REST. La entidad usuario posee atributos donde se especifican el nombre de usuario y contraseña, el sistema toma esta información y la verifica su autenticidad, para luego generar un token de acceso
 
