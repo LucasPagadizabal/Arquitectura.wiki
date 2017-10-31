@@ -9,7 +9,7 @@ También permite que cada usuario pueda crear reuniones, invitar a otros usuario
 
 Los servicios de la aplicación se consume a través de una Interfaz Web, mediante servicios REST.
 
-El desarrollo de la misma se llevo a cabo con diferentes tecnologías Java.
+El desarrollo de la misma se llevo a cabo con diferentes tecnologías Java(Hibernate,Jersey,MySQL JDBC,Apache Tomcat).
 
 Cada funcionalidad de la aplicación fue testeada con la tecnología JUnit.
 
