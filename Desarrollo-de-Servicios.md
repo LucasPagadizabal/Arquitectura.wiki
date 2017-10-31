@@ -18,6 +18,7 @@ En la siguiente sección se explica las diferentes funcionalidades que se pedía
 Para la creación de diferentes reuniones implementamos el método **createReunion()**, en el cual crea una instancia de la clase Reunión.  
 Para crear una reunión se necesita que se asocie a un calendario.  
 Dado el calendario, se lleva a cabo la búsqueda de que si esa reunión no se superpone con ninguna otra reunión en ese calendario.  
+
 **E.**
 En este ítem pensamos que lo mejor era crear una consulta jpql que traiga todas las reuniones creadas. El método que devuelve todas las reuniones es el “**getAllReuniones**”.  
 
