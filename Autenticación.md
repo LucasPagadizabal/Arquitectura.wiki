@@ -1,4 +1,4 @@
-# Sistema de autenticación
+# Capa de autenticación
 ***
 
 El sistema verifica el nombre de usuario y contraseña de la entidad usuario, si son correctas se genera un token de acceso 
